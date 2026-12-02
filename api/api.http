@@ -9,7 +9,7 @@ POST {{Baseurl}}/api/Register/register-user
 Content-Type: application/json
 
 {
-  "name": "cj",
+  "name": "cj2",
   "email": "cj@example.com",
   "password": "password123"
 }
