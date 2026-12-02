@@ -7,6 +7,7 @@ public static class Startup
     {
         builder.Services.AddControllers();
         builder.Services.AddOpenApi();
+        builder.Services.AddInfrastructureServices(builder.Configuration);
     }
 
     public static void ConfigurePipeline(this WebApplication app)
