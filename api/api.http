@@ -1,6 +1,17 @@
-@api_HostAddress = http://localhost:5035
+@Baseurl = http://localhost:5035
 
-GET {{api_HostAddress}}/weatherforecast/
-Accept: application/json
+
+Get {{Baseurl}}/api/Test
+
+###
+
+POST {{Baseurl}}/api/Register/register-user
+Content-Type: application/json
+
+{
+  "name": "cj",
+  "email": "cj@example.com",
+  "password": "password123"
+}
 
 ###
