@@ -5,7 +5,7 @@ Get {{Baseurl}}/api/Test
 
 ###
 
-POST {{Baseurl}}/api/Register/register-user
+POST {{Baseurl}}/api/Register/admin/register-user
 Content-Type: application/json
 
 {
