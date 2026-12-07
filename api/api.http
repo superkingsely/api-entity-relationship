@@ -15,3 +15,12 @@ Content-Type: application/json
 }
 
 ###
+POST {{Baseurl}}/api/Register/register-user
+Content-Type: application/json
+
+{
+  "name": "cj2",
+  "email": "cj@example.com",
+  "password": "password123"
+}
+
